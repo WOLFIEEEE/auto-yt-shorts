@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git remote remove:*)",
+      "Bash(Remove-Item -Recurse -Force .git)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
